@@ -97,3 +97,7 @@ Environment-based settings live in a `.env` file: copy `.env.example` to `.env` 
 ## Author
 
 Muhammad Saad Jadoon, AI Engineer
+
+## License
+
+All rights reserved. This project is not open source. No part of this code may be copied, modified, or redistributed without permission from Muhammad Saad Jadoon.
